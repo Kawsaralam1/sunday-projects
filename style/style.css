@@ -1,0 +1,60 @@
+.open-sans-normal {
+  font-family: "Open Sans", sans-serif;
+  font-optical-sizing: auto;
+  font-style: normal;
+  font-variation-settings:
+    "wdth" 100;
+}
+/* share or common styles  */
+
+.dark-2{
+    color: rgba(71, 71, 71, 1);
+}
+
+.btn-primary{
+    width:120px;
+    height:50px;
+    border-radius: 5px;
+    background-color: rgba(253, 110, 10, 1);
+    color:white;
+    border:none;
+}
+header{
+    /* background-image: url(../images/developer.png); */
+}
+/* nav styles start  */
+.text-color{
+    color:rgba(253, 110, 10, 1);
+}
+nav{
+    display:flex;
+    margin:50px 160px;
+    justify-content: space-between;
+    align-items:center;
+    border:2px solid red;
+}
+nav h3{
+    font-family: Open Sans;
+    font-size: 45px;
+    font-weight: 700;
+    
+}
+nav ul{
+    display:flex;
+    justify-content: center;
+    align-items:center;
+}
+nav ul li{
+    list-style: none;
+     margin-right:50px;
+}
+nav li a{
+    text-decoration:none;
+    font-size: 20px;
+    font-weight: 400;
+}
+/* banner styles  */
+.banner-greeting{
+    font-size: 45px;
+    font-weight: 400;
+}
